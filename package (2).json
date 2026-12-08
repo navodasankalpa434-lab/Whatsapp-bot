@@ -1,0 +1,20 @@
+{
+  "name": "shadowxcheatzz-bot",
+  "version": "1.0.0",
+  "description": "ShadowXcheatZz - WhatsApp panel key reseller bot with wallet, plans, stock and admin-verified payments",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "baileys": "^7.0.0-rc.9",
+    "dotenv": "^16.4.5",
+    "mongoose": "^8.8.0",
+    "pino": "^9.5.0"
+  }
+}
